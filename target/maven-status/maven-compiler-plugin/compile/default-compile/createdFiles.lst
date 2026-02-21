@@ -1,0 +1,15 @@
+com\soap\soap\gen\GetCountryRequest.class
+com\soap\soap\gen\package-info.class
+com\baeldung\springsoap\gen\GetCountryResponse.class
+com\soap\soap\gen\ObjectFactory.class
+com\baeldung\springsoap\gen\Currency.class
+com\soap\soap\configuration\WebServiceConfig.class
+com\soap\soap\gen\GetCountryResponse.class
+com\soap\soap\gen\Country.class
+com\baeldung\springsoap\gen\ObjectFactory.class
+com\baeldung\springsoap\gen\Country.class
+com\baeldung\springsoap\gen\repository\CountryRepository.class
+com\soap\soap\gen\Currency.class
+com\baeldung\springsoap\gen\package-info.class
+com\soap\soap\SoapApplication.class
+com\baeldung\springsoap\gen\GetCountryRequest.class
